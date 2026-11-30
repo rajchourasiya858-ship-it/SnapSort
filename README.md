@@ -1,2 +1,18 @@
-# SnapSort
-SnapSort is a smart file management and organization web application that helps users upload, sort, categorize, and manage their files in one place. It provides a simple and user-friendly interface to make file organization faster, easier, and more efficient. Users can easily find files through search and organize them based on different categories
+SnapSort
+
+SnapSort is a smart file organization tool designed to help users manage and organize their files efficiently.
+
+Key Features
+
+- Upload and manage files
+- Organize files into categories
+- Search and find files easily
+- Simple and user-friendly interface
+
+Technology Stack
+
+- Python
+- Flask
+- HTML
+- CSS
+- JavaScript
